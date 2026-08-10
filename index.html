@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ezekiel — Junior Web Developer</title>
+  <link rel="icon" type="image/png" href="assets/Favicon.png">
+  <meta name="description"
+    content="Portfolio of Ezekiel, a junior web developer specializing in WordPress, Elementor, Divi, WooCommerce, and Webflow. Available for corporate roles and freelance projects.">
+
+  <!-- Google Fonts: Roboto Mono + Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ============================================
+       HEADER
+       ============================================ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <!-- Placeholder logo — replace src with your logo -->
+      <a href="#" class="header-logo" aria-label="Home">
+        <img src="assets/Main Logo.png" alt="Ezekiel Logo" width="38" height="38">
+      </a>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================
+       MOBILE / POPUP MENU
+       ============================================ -->
+  <div class="popup-menu" id="popup-menu" aria-hidden="true">
+    <div class="popup-menu-inner">
+      <!-- Top bar: logo left, close right -->
+      <div class="popup-top">
+        <a href="#" class="popup-logo" aria-label="Home">
+          <img src="assets/Main Logo.png" alt="Ezekiel Logo">
+        </a>
+        <button class="popup-close" id="popup-close-btn" aria-label="Close menu">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="6" y1="6" x2="22" y2="22" />
+            <line x1="22" y1="6" x2="6" y2="22" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Nav links -->
+      <nav class="popup-nav" aria-label="Main navigation">
+        <a href="#about" class="popup-link"><span class="popup-link-num">01</span>About</a>
+        <a href="#projects" class="popup-link"><span class="popup-link-num">02</span>Projects</a>
+        <a href="#timeline" class="popup-link"><span class="popup-link-num">03</span>Timeline</a>
+        <a href="#contact" class="popup-link"><span class="popup-link-num">04</span>Contact</a>
+      </nav>
+
+      <!-- Social icons (placeholders — replace hrefs) -->
+      <div class="popup-socials">
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54v-2.89h2.54V9.845c0-2.507 1.493-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12z" />
+          </svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 1.17.054 1.97.24 2.43.403a4.092 4.092 0 011.523.99 4.092 4.092 0 01.99 1.524c.163.46.349 1.26.403 2.428.058 1.267.07 1.647.07 4.851s-.012 3.584-.07 4.85c-.054 1.17-.24 1.97-.403 2.43a4.1 4.1 0 01-.99 1.523 4.1 4.1 0 01-1.524.99c-.46.163-1.26.349-2.428.403-1.267.058-1.647.07-4.851.07s-3.584-.012-4.85-.07c-1.17-.054-1.97-.24-2.43-.403a4.1 4.1 0 01-1.523-.99 4.1 4.1 0 01-.99-1.524c-.163-.46-.349-1.26-.403-2.428C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.054-1.17.24-1.97.403-2.43a4.1 4.1 0 01.99-1.523A4.1 4.1 0 015.15 2.207c.46-.163 1.26-.349 2.428-.403C8.846 2.175 9.226 2.163 12 2.163zm0 1.802c-3.15 0-3.504.012-4.743.068-1.145.052-1.767.244-2.18.405a3.6 3.6 0 00-1.338.87 3.6 3.6 0 00-.87 1.337c-.161.414-.353 1.036-.405 2.18C2.408 9.067 2.396 9.42 2.396 12.57v-.001c0 3.15.012 3.504.068 4.743.052 1.145.244 1.767.405 2.18.192.502.437.902.87 1.338.436.433.836.678 1.337.87.414.161 1.036.353 2.18.405 1.24.056 1.593.068 4.744.068s3.504-.012 4.743-.068c1.145-.052 1.767-.244 2.18-.405a3.6 3.6 0 001.338-.87c.433-.436.678-.836.87-1.337.161-.414.353-1.036.405-2.18.056-1.24.068-1.593.068-4.744s-.012-3.504-.068-4.743c-.052-1.145-.244-1.767-.405-2.18a3.6 3.6 0 00-.87-1.338 3.6 3.6 0 00-1.337-.87c-.414-.161-1.036-.353-2.18-.405C15.504 3.977 15.15 3.965 12 3.965zM12 6.838a5.162 5.162 0 110 10.324 5.162 5.162 0 010-10.324zm0 1.802a3.36 3.36 0 100 6.72 3.36 3.36 0 000-6.72zm5.406-2.063a1.206 1.206 0 110 2.412 1.206 1.206 0 010-2.412z" />
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="social-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-label">Junior Web Developer</p>
+        <h1 class="hero-title">Building reliable,<br>user-focused web solutions.</h1>
+        <p class="hero-subtitle">I create clean, maintainable WordPress websites designed for performance and long-term
+          value.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="assets/Resume_Ezekiel-Ruben.pdf" class="btn btn-outline" target="_blank" download>Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Placeholder — replace with your photo or device mockup -->
+        <div class="hero-image-placeholder" id="hero-img-placeholder">
+          <img src="assets/Ezekiel Ruben Image.jpg" alt="Ezekiel Ruben" class="hero-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section class="about" id="about">
+    <!-- Cloud / mask reveal wrapper -->
+    <div class="about-mask-wrapper">
+      <div class="about-inner">
+        <div class="about-content">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Dedicated to quality&nbsp;work and&nbsp;continuous growth.</h2>
+          <p class="about-text">
+            I’m a junior WordPress developer with <strong>2+ years of experience</strong> building custom websites,
+            mainly using
+            <strong>Elementor</strong> with custom <strong>CSS</strong>, <strong>JavaScript</strong> and
+            <strong>PHP</strong>. I’m familiar with various plugins and other CMS platforms
+            like
+            <strong>Webflow</strong>, allowing me to adapt to different project needs. I’m committed to delivering
+            functional,
+            conversion-ready sites, continuously learning new tools, and taking responsibility for my work. I value
+            clear communication, teamwork, and professional standards, and I’m looking for a role where I can contribute
+            and grow as a developer.
+          </p>
+          <p class="about-text">
+            What sets me apart is my eagerness to learn new tools and workflows, take responsibility for my work, and
+            deliver sites that meet professional standards. I value clear communication, teamwork, and contributing
+            meaningfully while continuing to grow as a developer.
+          </p>
+        </div>
+
+        <!-- Infinite logo marquee (merged into About) -->
+        <div class="marquee-strip">
+          <div class="marquee-track" aria-hidden="true">
+            <div class="marquee-set">
+              <div class="marquee-item"><img src="assets/Skills Logo/WordPress.png" alt="WordPress"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Elementor (1).png" alt="Elementor"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Divi (1).png" alt="Divi"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Woocommerce.png" alt="WooCommerce"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Webflow.png" alt="Webflow"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/HTML.png" alt="HTML"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/CSS.png" alt="CSS"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/JS.png" alt="JavaScript"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Bricks.png" alt="Bricks Builder"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/PHP.png" alt="PHP"></div>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="marquee-set">
+              <div class="marquee-item"><img src="assets/Skills Logo/WordPress.png" alt="WordPress"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Elementor (1).png" alt="Elementor"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Divi (1).png" alt="Divi"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Woocommerce.png" alt="WooCommerce"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Webflow.png" alt="Webflow"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/HTML.png" alt="HTML"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/CSS.png" alt="CSS"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/JS.png" alt="JavaScript"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/Bricks.png" alt="Bricks Builder"></div>
+              <div class="marquee-item"><img src="assets/Skills Logo/PHP.png" alt="PHP"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROJECTS SECTION (Horizontal Scroll)
+       ============================================ -->
+  <section class="projects" id="projects">
+    <div class="projects-scroll-wrapper">
+      <div class="projects-track">
+
+        <!-- Slide 1 -->
+        <div class="project-slide project-slide-1">
+          <div class="project-glow"></div>
+          <div class="project-slide-inner">
+            <div class="project-devices">
+              <div class="device device-desktop">
+                <div class="device-screen">
+                  <img src="assets/Project Image/Project number1.png" alt="" class="project-img">
+                </div>
+              </div>
+            </div>
+            <h3 class="project-title">This project is designed to showcase a variety of houses available for sale,
+              providing potential buyers with a clear and appealing presentation of each property.</h3>
+            <div class="project-tags">
+              <span class="tag">Elementor</span><span class="tag">ACF</span><span class="tag">JetForm</span><span
+                class="tag">JavaScript</span><span class="tag">CSS</span><span class="tag">Grid Builder</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="project-slide project-slide-2">
+          <div class="project-glow"></div>
+          <div class="project-slide-inner">
+            <div class="project-devices">
+              <div class="device device-desktop">
+                <div class="device-screen">
+                  <img src="assets/Project Image/Project number2.png" alt="" class="project-img">
+                </div>
+              </div>
+            </div>
+            <h3 class="project-title">This project highlights and sells artwork while showcasing the talents of each
+              featured artist, providing a platform for both exposure and e-commerce.</h3>
+            <div class="project-tags">
+              <span class="tag">Elementor</span><span class="tag">WooCommerce</span><span class="tag">Gravity
+                Form</span><span class="tag">JavaScript</span><span class="tag">CSS</span><span class="tag">Grid
+                Builder</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="project-slide project-slide-3">
+          <div class="project-glow"></div>
+          <div class="project-slide-inner">
+            <div class="project-devices">
+              <div class="device device-desktop">
+                <div class="device-screen">
+                  <img src="assets/Project Image/Project number3.png" alt="" class="project-img">
+                </div>
+              </div>
+            </div>
+            <h3 class="project-title">This project demonstrates smooth scroll-based animations and a dynamic page
+              loader, enhancing user experience and interactivity.</h3>
+            <div class="project-tags">
+              <span class="tag">Elementor</span><span class="tag">GSAP</span><span class="tag">JavaScript</span><span
+                class="tag">CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="project-slide project-slide-4">
+          <div class="project-glow"></div>
+          <div class="project-slide-inner">
+            <div class="project-devices">
+              <div class="device device-desktop">
+                <div class="device-screen">
+                  <img src="assets/Project Image/Project number4.png" alt="" class="project-img">
+                </div>
+              </div>
+            </div>
+            <h3 class="project-title">This project features an e-commerce platform for Mediterranean diet products,
+              complemented by informative blogs that promote the products and educate users.</h3>
+            <div class="project-tags">
+              <span class="tag">Elementor</span><span class="tag">GTranslate</span><span class="tag">Gravity
+                Form</span><span class="tag">ACF</span><span class="tag">JavaScript</span><span class="tag">CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="project-slide project-slide-5">
+          <div class="project-glow"></div>
+          <div class="project-slide-inner">
+            <div class="project-devices">
+              <div class="device device-desktop">
+                <div class="device-screen">
+                  <img src="assets/Project Image/Project number5.png" alt="Nova Legal Partners Desktop Preview"
+                    class="project-img">
+                </div>
+              </div>
+            </div>
+            <h3 class="project-title">This project delivers essential information to empower users and includes a
+              scheduling feature to enhance usability and engagement.</h3>
+            <div class="project-tags">
+              <span class="tag">Elementor</span><span class="tag">JavaScript</span><span class="tag">CSS</span><span
+                class="tag">Gsap</span><span class="tag">Contact Form 7</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROGRESSIVE TIMELINE SECTION
+       ============================================ -->
+  <section class="timeline" id="timeline">
+    <div class="timeline-inner">
+      <p class="section-label">Timeline</p>
+      <h2 class="section-title">My journey so far.</h2>
+
+      <div class="timeline-track">
+        <!-- Vertical base line + animated progress line -->
+        <div class="timeline-line" aria-hidden="true">
+          <div class="timeline-progress-line"></div>
+        </div>
+
+        <!-- Item 1 — LEFT -->
+        <div class="timeline-item timeline-left">
+          <div class="timeline-card">
+            <div class="timeline-card-icon">
+              <img src="assets/Logo Experience/Elem.png" alt="Elementary School">
+            </div>
+            <h3 class="timeline-card-title">San Nicolas Elementary School</h3>
+            <p class="timeline-card-subtitle">2006 — 2012</p>
+          </div>
+          <div class="timeline-marker"></div>
+        </div>
+
+        <!-- Item 2 — RIGHT -->
+        <div class="timeline-item timeline-right">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-icon">
+              <img src="assets/Logo Experience/High School.png" alt="High School">
+            </div>
+            <h3 class="timeline-card-title">Dasmariñas East National High School
+              (JHS)</h3>
+            <p class="timeline-card-subtitle">2012 — 2016</p>
+          </div>
+        </div>
+
+        <!-- Item 3 — LEFT -->
+        <div class="timeline-item timeline-left">
+          <div class="timeline-card">
+            <div class="timeline-card-icon">
+              <img src="assets/Logo Experience/STI.png" alt="Senior High School">
+            </div>
+            <h3 class="timeline-card-title">System Technology Institute
+              (STI) -Dasmaiñas Campus (SHS)</h3>
+            <p class="timeline-card-subtitle">2016 — 2018</p>
+          </div>
+          <div class="timeline-marker"></div>
+        </div>
+
+        <!-- Item 4 — RIGHT -->
+        <div class="timeline-item timeline-right">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-icon">
+              <img src="assets/Logo Experience/CVSU.png" alt="College">
+            </div>
+            <h3 class="timeline-card-title">Cavite State University – Silang Campus
+              Bachelor of Science in Information Technology</h3>
+            <p class="timeline-card-subtitle">2018 — 2023</p>
+          </div>
+        </div>
+
+        <!-- Item 5 — LEFT -->
+        <div class="timeline-item timeline-left">
+          <div class="timeline-card">
+            <div class="timeline-card-icon">
+              <img src="assets/Logo Experience/Archicoder.png" alt="Bootcamp">
+            </div>
+            <h3 class="timeline-card-title">Archicoder</h3>
+            <p class="timeline-card-subtitle">2023 — February 2026</p>
+          </div>
+          <div class="timeline-marker"></div>
+        </div>
+
+        <!-- Item 6 — RIGHT -->
+        <div class="timeline-item timeline-right">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-card-icon">
+              <img src="assets/Logo Experience/GodesQ.png" alt="GodesQ Digital Marketing Services">
+            </div>
+            <h3 class="timeline-card-title">GodesQ Digital Marketing Services</h3>
+            <p class="timeline-card-subtitle">August — Current</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-info">
+        <p class="section-label">Get in Touch</p>
+        <h2 class="section-title">Let's work together.</h2>
+        <p class="contact-text">I'm currently open to junior developer roles and freelance projects. Feel free to reach
+          out — I'd love to hear about your team or project.</p>
+        <div class="contact-details">
+          <!-- Replace with real details -->
+          <a href="mailto:ezekielruben012@gmail.com" class="contact-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <polyline points="22,4 12,13 2,4" />
+            </svg>
+            ezekielruben012@gmail.com
+          </a>
+          <a href="tel:09501876771" class="contact-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+            +63 950 187 6771
+          </a>
+        </div>
+        <a href="assets/Resume_Ezekiel-Ruben.pdf" class="btn btn-primary" style="margin-top:2rem;" target="_blank"
+          download>Download Resume</a>
+      </div>
+
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/ezekielruben012@gmail.com"
+        method="POST" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+          <span class="form-error" id="name-error">Please enter your name.</span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          <span class="form-error" id="email-error">Please enter a valid email.</span>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Project inquiry">
+          <span class="form-error" id="subject-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+          <span class="form-error" id="message-error">Please enter a message.</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="#" class="footer-logo" aria-label="Home">
+        <img src="assets/Main Logo.png" alt="Ezekiel Logo" width="32" height="32">
+      </a>
+      <p class="footer-copy">&copy; 2026 Ezekiel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       SCRIPTS
+       ============================================ -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
